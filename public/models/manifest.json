@@ -1,0 +1,4 @@
+{
+  "note": "Place Mixamo / ReadyPlayerMe / Avaturn .glb humanoid models in public/models/ and list filenames here (e.g. \"kisi1\": \"kisi1.glb\") for automatic loading with zero 404 console errors. You can also load .glb files live from the HUD.",
+  "avatars": {}
+}
